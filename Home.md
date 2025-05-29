@@ -5,34 +5,34 @@
 The purpose of this document is to define the requirements for the CyriptoTrader application.
 This desktop application aims to simplify, automate, and optimize cryptocurrency trading activities by providing users with real-time coin analysis, trading signal generation, and (optionally) trade execution functionalities using the Binance exchange API.  
 The tool is primarily designed for:  
-Retail traders seeking data-driven trade signals.  
-Amateur and professional algorithmic traders who want a GUI-based platform.  
-Technical analysts interested in monitoring multiple cryptocurrencies at once.  
+* Retail traders seeking data-driven trade signals.  
+* Amateur and professional algorithmic traders who want a GUI-based platform.  
+* Technical analysts interested in monitoring multiple cryptocurrencies at once.  
 The bot emphasizes multi-coin monitoring, multithreaded analysis, technical analysis strategy blending, and risk management automation (via stop-loss and take-profit features), offering a balance between control and automation.  
 ## Scope  
 The CyriptoTrader application allows users to:  
-Connect securely to the Binance platform through API credentials.  
-Select multiple cryptocurrencies for simultaneous monitoring.  
-Perform technical analysis using widely accepted indicators such as Simple Moving Average (SMA), Relative Strength Index (RSI), Moving Average Convergence Divergence (MACD), and Bollinger Bands.  
-Generate trading signals (BUY, SELL, HOLD) based on individual indicator outputs and configurable weightings.  
-Simulate buy and sell orders with balance tracking, or optionally place live trades (extensions planned).  
-Visualize market trends with dynamic graphical charts and live updating signal tables.  
-Configure trading parameters, coin lists, and strategies through an intuitive graphical settings panel.  
-Maintain a historical transaction log and activity logs for monitoring past actions.  
+* Connect securely to the Binance platform through API credentials.  
+* Select multiple cryptocurrencies for simultaneous monitoring.  
+* Perform technical analysis using widely accepted indicators such as Simple Moving Average (SMA), Relative Strength Index (RSI), Moving Average Convergence Divergence (MACD), and Bollinger Bands.  
+* Generate trading signals (BUY, SELL, HOLD) based on individual indicator outputs and configurable weightings.  
+* Simulate buy and sell orders with balance tracking, or optionally place live trades (extensions planned).  
+* Visualize market trends with dynamic graphical charts and live updating signal tables.  
+* Configure trading parameters, coin lists, and strategies through an intuitive graphical settings panel.  
+* Maintain a historical transaction log and activity logs for monitoring past actions.  
 The application currently operates in simulation mode by default, avoiding live trades unless specifically modified. However, the design ensures future scalability for integration of live trading modes or expansion to other exchanges. The code is stored at .  
 ## Objectives  
 The primary objectives of CyriptoTrader are:  
-To automate the tedious monitoring and analysis of multiple coins.  
-To increase consistency and reduce emotion-driven trading decisions.  
-To offer a simple yet powerful interface for users who may not be proficient in programming.  
-To maintain a system that is easily customizable, extensible, and transparent to users (e.g., users can tune strategy parameters or view detailed logs).  
+* To automate the tedious monitoring and analysis of multiple coins.  
+* To increase consistency and reduce emotion-driven trading decisions.  
+* To offer a simple yet powerful interface for users who may not be proficient in programming.  
+* To maintain a system that is easily customizable, extensible, and transparent to users (e.g., users can tune strategy parameters or view detailed logs).  
 ## Target Audience  
 This document and the system it describes are intended for:  
-Software developers maintaining or extending the application.  
-End-users (individual cryptocurrency traders) seeking a personal assistant for trading.  
-Technical stakeholders considering integration into larger trading systems.  
-QA teams testing functionalities against documented requirements.  
-Future project contributors or collaborators.  
+* Software developers maintaining or extending the application.  
+* End-users (individual cryptocurrency traders) seeking a personal assistant for trading.  
+* Technical stakeholders considering integration into larger trading systems.  
+* QA teams testing functionalities against documented requirements.  
+* Future project contributors or collaborators.  
 ## Definitions, Acronyms, and Abbreviations
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
